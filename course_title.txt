@@ -1,2 +1,4 @@
 Algorithm analysis
 Theory of computation
+Digital Electronics
+
